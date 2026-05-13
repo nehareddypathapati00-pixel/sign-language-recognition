@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dynamic Sign Language Recognition System
 
 A real-time hand gesture recognition system built using Python, OpenCV, MediaPipe, and TensorFlow.
@@ -52,3 +53,7 @@ python predict.py
 ## Author
 
 P.Neha Reddy
+=======
+# sign-language-recognition
+AI-powered sign language recognition project
+>>>>>>> 0e83ec991de74dc8f328d1328d5bee6319a2764f
