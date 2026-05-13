@@ -1,0 +1,16 @@
+{
+  "gestures": [
+    "hello",
+    "thanks",
+    "yes",
+    "no",
+    "iloveyou"
+  ],
+  "gesture_to_idx": {
+    "hello": 0,
+    "thanks": 1,
+    "yes": 2,
+    "no": 3,
+    "iloveyou": 4
+  }
+}
